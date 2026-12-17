@@ -1,0 +1,5 @@
+{
+  "name": "iruri-tabs",
+  "owner": { "name": "erurystudycafe2020-svg" },
+  "plugins": [{ "name": "iruri-tabs", "source": "./" }]
+}
